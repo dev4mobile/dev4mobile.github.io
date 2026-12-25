@@ -1,9 +1,10 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
-<head><meta name="robots" content="noindex,nofollow">
+<head>
+<meta name="robots" content="noindex,nofollow">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>用 Opus 5.6 的人注意了：别再一步步写步骤，给它目标、评分方式和时间就够了</title>
+<title>别再一步步教 Opus 5.6 了：给目标和评分标准，100 局赢 98 局</title>
 <style>
   *,*::before,*::after{box-sizing:border-box;}
   html,body{margin:0;padding:0;background:#EDEEF2;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif;}
@@ -31,9 +32,9 @@
 
 <div class="page">
   <div style="margin:0 0 10px;font-size:12px;letter-spacing:.18em;color:#2563EB;font-weight:700;">CLAUDE OPUS 5.6 · 提示词实践</div>
-  <h1 style="margin:0 0 22px;font-size:26px;line-height:1.45;font-weight:800;color:#0F172A;letter-spacing:-.01em;">用 Opus 5.6 的人注意了：别再一步步写步骤，<span style="color:#2563EB;">给它目标、评分方式和时间就够了</span></h1>
+  <h1 style="margin:0 0 22px;font-size:26px;line-height:1.45;font-weight:800;color:#0F172A;letter-spacing:-.01em;">别再一步步教 Opus 5.6 了：<span style="color:#2563EB;">给目标和评分标准，100 局赢 98 局</span></h1>
   <section id="article" style="padding:26px 2px 40px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif;color:#2B2F36;word-break:break-word;">
-<p style="margin:0 0 22px;font-size:15.5px;line-height:1.85;color:#2B2F36;letter-spacing:.25px;text-align:left;">用 Opus 5.6 的人注意了：别再把任务拆成一步步喂给它。Claude 官方开发者博客前几天发了一篇 Opus 5.6 用法指南，拿同一批提示词让 Opus 5.6 和 Opus 5.5 做同样的事。结论很直接：把完整的问题交给它，再给它一个检查结果的办法，步骤让它自己想。</p>
+<p style="margin:0 0 22px;font-size:15.5px;line-height:1.85;color:#2B2F36;letter-spacing:.25px;text-align:left;">别再把任务拆成一步步喂给 Opus 5.6 了。Claude 官方开发者博客前几天发了一篇 Opus 5.6 用法指南，拿同一批提示词让 Opus 5.6 和 Opus 5.5 做同样的事。结论很直接：把完整的问题交给它，再给它一个检查结果的办法，步骤让它自己想。</p>
 <p style="margin:0 0 22px;font-size:15.5px;line-height:1.85;color:#2B2F36;letter-spacing:.25px;text-align:left;">举个例子。让它在一小时内写一个国际象棋引擎，也就是让电脑下棋的程序。没人提示，它先写出一个基础版，再让基础版自己跟自己下。然后用这些棋局，训练了一个小神经网络来判断局面好坏。拿去和 Opus 5.5 写的引擎下 100 局，赢 98 局，平 2 局。</p>
 <p style="margin:0 0 22px;font-size:15.5px;line-height:1.85;color:#2B2F36;letter-spacing:.25px;text-align:left;">另一面是，它默认会做更多检查，所以很多任务比 Opus 5.5 花的时间更长。这篇指南一半在讲怎么放手，一半在讲怎么让它别测过头。下面按原文顺序整理成可以照做的要点，英文原提示词都保留了，可以直接复制，后面附中文意思。</p>
 <h2 style="margin:44px 0 22px;padding-left:13px;border-left:4px solid #2563EB;font-size:19px;line-height:1.5;font-weight:800;color:#111827;letter-spacing:.2px;text-align:left;">1. 先看它强在哪</h2>
